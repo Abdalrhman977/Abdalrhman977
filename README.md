@@ -1,44 +1,55 @@
 # Hi, I'm Abdalrhman Ahmed 👋
 
-**Systems & Infrastructure Specialist** with 3+ years of hands-on IT across multi-site environments:
-a restaurant group with 16 branches, HQ, a factory and a warehouse, and before that a financial trading firm.
-On the side I rebuild infrastructure from scratch in a home lab and document what I built, how I verified it, and what broke.
+**Systems & Infrastructure Specialist** in Cairo, Egypt, with 3+ years of hands-on IT across multi-site companies: a restaurant group with 16 branches, HQ, a factory and a warehouse, and before that a financial trading firm.
 
-- 💼 Now: **IT Specialist @ Burger Republic**: Windows Server, Active Directory, Linux, branch networking, POS/ERP support, PowerShell/Python automation
-- 🔧 Lab: **Active Directory build** (Windows Server 2022, DNS, DHCP, file shares, GPOs)
-- 📚 Studying: **AZ-104** (Azure Administrator)
-- 🎯 Open to: Systems Administrator / Infrastructure roles, on-site, hybrid or remote
-- 📍 Cairo, Egypt
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/abdalrhman-ahmed-a17a48238/)
+I also build infrastructure in a home lab and document each step: what I built, how I tested it, what broke and how I fixed it.
+
+- 💼 **Now:** IT Specialist for the restaurant group: branch networks, new branch setup (Windows, routers, access points, POS), and troubleshooting for POS/ERP, printers and IP cameras
+- 🎯 **Open to:** Systems Administrator and Infrastructure roles, on-site, hybrid or remote
+- 📚 **Next:** Azure (AZ-104)
+- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/abdalrhman-ahmed-a17a48238/)
 
 ---
 
-### 🧪 Featured project: [it-infra-labs](https://github.com/Abdalrhman977/it-infra-labs)
-Hands-on labs in VMware Workstation with screenshots, verification and troubleshooting notes.
+## 🧪 Main project: [it-infra-labs](https://github.com/Abdalrhman977/it-infra-labs)
 
-| Lab | Highlights | Status |
+Home labs in VMware Workstation, with screenshots, tests and troubleshooting notes.
+
+| Lab | What I built and tested | Status |
 |---|---|---|
-| [Active Directory](https://github.com/Abdalrhman977/it-infra-labs/tree/main/01-ad-lab) | New forest `lab.local`, OU design, 15 users + RBAC groups, domain-joined client, DHCP scope, share + NTFS permissions, PowerShell bulk user creation from CSV | Done ✅ |
-| Networking | Subnetting, VLANs, routing | 🛠️ Planned |
-| Wireshark | Packet analysis (DHCP, DNS, ARP, TCP) | 🛠️ Planned |
-| Linux | Users, permissions, services, SSH | 🛠️ Planned |
-| Azure | Entra ID, VMs, networking notes | 🛠️ Planned |
+| [Active Directory](https://github.com/Abdalrhman977/it-infra-labs/tree/main/01-ad-lab) | Two domain controllers, DNS, DHCP failover, Group Policy, a file server with quotas, backup and restore. The client still logs in with DC01 switched off. | ✅ Done |
+| [Linux](https://github.com/Abdalrhman977/it-infra-labs/tree/main/04-linux) | Ubuntu Server: SSH keys only, nginx, `ufw` firewall, team share, daily backup with cron and a tested restore. Broke nginx on purpose and traced it through the logs. | ✅ Done |
+| [Wireshark](https://github.com/Abdalrhman977/it-infra-labs/tree/main/03-wireshark) | DHCP, DNS, TCP and TLS captures, HTTP vs HTTPS, a 15-filter cheat sheet | ✅ Home network done, AD traffic next |
+| Networking | VLANs, routing, OSPF, ACLs | 🗓️ Planned |
+| Azure | Entra ID, virtual networks, VMs | 🗓️ Planned |
+
+## 🔧 Tools I built for real IT problems
+
+| Project | Problem it solves |
+|---|---|
+| [Branch monitoring](https://github.com/Abdalrhman977/it-infra-labs/tree/main/06-branch-monitoring) | Nobody knew a branch was offline until someone called. Uptime Kuma now checks each branch over two paths, which helps show where the fault is. |
+| [it-ticket-log](https://github.com/Abdalrhman977/it-ticket-log) | Support issues came in by phone and were never written down. A small Flask app logs them and shows repeat problems. |
+| [ap-reboot-tools](https://github.com/Abdalrhman977/ap-reboot-tools) | Restarts access points and routers remotely, one or a whole list, with no site visit. |
+| [file-vault](https://github.com/Abdalrhman977/file-vault) | Learning project: encrypts files with a password (AES-256-GCM). |
+
+I write scripts and apps with AI help, then read, test and deploy them myself.
 
 ---
 
-### 🛠️ Skills & tools
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D6?style=flat&logo=microsoft&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+## 🛠️ Skills
 
-**Core:** AD DS · DNS · DHCP · OU design · Share/NTFS permissions · Branch networking (routers, PoE, IP cameras/NVR) · POS/ERP support · PowerShell & Python automation · Troubleshooting (dcdiag, nslookup, Event Viewer)
+| Area | Tools |
+|---|---|
+| **Windows** | Windows Server, Active Directory, DNS, DHCP, Group Policy, file shares, NTFS permissions |
+| **Linux** | Ubuntu Server, SSH, nginx, `ufw`, systemd, cron |
+| **Networking** | TCP/IP, routers, access points, Wireshark |
+| **Scripting** | PowerShell, Bash, Python |
+| **Support** | POS/ERP systems, printers, IP camera/NVR troubleshooting, remote support, documentation |
 
-### 📜 Training
-- **IT Gate Academy** (2021): MCSA track (Windows Server), CCNA Cyber Ops track, Linux Essentials
-- **OSCP and CEH** coursework · practising offensive security on Hack The Box
-- **AZ-104** Azure Administrator: in progress
+## 📜 Training
+
+Courses at IT Gate Academy (training courses, not vendor certifications):
+
+- **Systems:** MCSA (Windows Server), Linux Admin 1 and 2
+- **Networking:** CCNA
+- **Security:** CEH, OSCP
