@@ -30,6 +30,7 @@ Home labs in VMware Workstation, with screenshots, tests and troubleshooting not
 | [Branch monitoring](https://github.com/Abdalrhman977/it-infra-labs/tree/main/06-branch-monitoring) | Nobody knew a branch was offline until someone called. Uptime Kuma now checks each branch over two paths, which helps show where the fault is. |
 | [it-ticket-log](https://github.com/Abdalrhman977/it-ticket-log) | Support issues came in by phone and were never written down. A small Flask app logs them and shows repeat problems. |
 | [ap-reboot-tools](https://github.com/Abdalrhman977/ap-reboot-tools) | Restarts access points and routers remotely, one or a whole list, with no site visit. |
+| [ip-change](https://github.com/Abdalrhman977/ip-change) | Switches a Windows PC's Wi-Fi between DHCP and a static IP from a small menu, without opening the network settings each time. |
 | [file-vault](https://github.com/Abdalrhman977/file-vault) | Learning project: encrypts files with a password (AES-256-GCM). |
 
 I write scripts and apps with AI help, then read, test and deploy them myself.
